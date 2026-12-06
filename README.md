@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sanskar2804P/leetcode/tree/master/0075-sort-colors) |
+| [0128-longest-consecutive-sequence](https://github.com/Sanskar2804P/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0493-reverse-pairs](https://github.com/Sanskar2804P/leetcode/tree/master/0493-reverse-pairs) |
 ## Two Pointers
 |  |
@@ -50,4 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Sanskar2804P/leetcode/tree/master/0493-reverse-pairs) |
+## Hash Table
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Sanskar2804P/leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Sanskar2804P/leetcode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
