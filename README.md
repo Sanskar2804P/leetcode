@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Sanskar2804P/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/Sanskar2804P/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0493-reverse-pairs](https://github.com/Sanskar2804P/leetcode/tree/master/0493-reverse-pairs) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/Sanskar2804P/leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 ## Two Pointers
 |  |
 | ------- |
