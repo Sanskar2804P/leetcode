@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Sanskar2804P/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Sanskar2804P/leetcode/tree/master/0013-roman-to-integer) |
+| [0258-add-digits](https://github.com/Sanskar2804P/leetcode/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/Sanskar2804P/leetcode/tree/master/0507-perfect-number) |
 ## String
 |  |
@@ -149,4 +150,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Sanskar2804P/leetcode/tree/master/0005-longest-palindromic-substring) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Sanskar2804P/leetcode/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Sanskar2804P/leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
