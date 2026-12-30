@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/Sanskar2804P/leetcode/tree/master/0493-reverse-pairs) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Sanskar2804P/leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [1672-richest-customer-wealth](https://github.com/Sanskar2804P/leetcode/tree/master/1672-richest-customer-wealth) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Sanskar2804P/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Two Pointers
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Sanskar2804P/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sanskar2804P/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [1446-consecutive-characters](https://github.com/Sanskar2804P/leetcode/tree/master/1446-consecutive-characters) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Sanskar2804P/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Matrix
 |  |
 | ------- |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Sanskar2804P/leetcode/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/Sanskar2804P/leetcode/tree/master/0258-add-digits) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Sanskar2804P/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Number Theory
 |  |
 | ------- |
